@@ -1,0 +1,48 @@
+pulmonary nodule
+ground glass opacity
+consolidation
+pleural effusion
+pericardial effusion
+atelectasis
+pulmonary emphysema
+bronchiectasis
+pulmonary fibrosis
+interstitial lung disease
+pneumothorax
+lung mass
+mediastinal lymphadenopathy
+hilar lymphadenopathy
+axillary lymphadenopathy
+aortic calcification
+coronary calcification
+cardiomegaly
+pulmonary hypertension
+pulmonary embolism
+aortic aneurysm
+aortic dissection
+pleural thickening
+pleural calcification
+pulmonary edema
+tree in bud pattern
+mosaic attenuation
+honeycombing
+reticular pattern
+septal thickening
+cavitation
+lung abscess
+bronchial wall thickening
+mucus plugging
+tracheal stenosis
+esophageal dilation
+thyroid nodule
+rib fracture
+vertebral compression fracture
+sternal fracture
+chest wall mass
+pericardial calcification
+valve calcification
+cardiac enlargement
+pulmonary congestion
+subcutaneous emphysema
+pneumomediastinum
+foreign body

@@ -1,0 +1,32 @@
+trachea
+left main bronchus
+right main bronchus
+left upper lobe
+left lower lobe
+right upper lobe
+right middle lobe
+right lower lobe
+left lung
+right lung
+heart
+aorta
+ascending aorta
+descending aorta
+aortic arch
+pulmonary artery
+superior vena cava
+inferior vena cava
+mediastinum
+left hilum
+right hilum
+left pleura
+right pleura
+pericardium
+esophagus
+thyroid
+chest wall
+spine
+sternum
+left breast
+right breast
+diaphragm

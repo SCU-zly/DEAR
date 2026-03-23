@@ -1,0 +1,65 @@
+# DEAR Default Configuration for BIMCV-R
+
+data:
+  data_root: /path/to/BIMCV-R/data_root    # directory containing .nii.gz files
+  csv_root: /path/to/BIMCV-R               # directory containing train.csv, valid.csv, test.csv
+  train_csv: train.csv
+  valid_csv: valid.csv
+  test_csv: test.csv
+  organ_phrases: resources/entity_phrases/organs.txt
+  lesion_phrases: resources/entity_phrases/lesions.txt
+  volume_size: [32, 256, 256]  # D, H, W after resize
+  max_report_len: 256
+
+vision:
+  in_channels: 1
+  patch_size: [4, 16, 16]
+  embed_dim: 768
+  depth: 6
+  num_heads: 12
+  mlp_ratio: 4.0
+  drop_rate: 0.0
+
+phrase_encoder:
+  model_name: microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract
+  freeze: true
+  hidden_size: 768
+
+entity_aligner:
+  hidden_dim: 768
+  num_heads: 8
+  ogca:
+    top_k: 32
+    delta: 1
+    max_kv_tokens: 256
+  lgca:
+    alpha_init: 0.5
+
+mapping:
+  visual_in: 768
+  text_in: 768
+  llm_hidden: 4096
+  num_visual_tokens: 64
+
+llm:
+  model_path: meta-llama/Llama-2-7b-chat-hf  # HuggingFace model ID or local path
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules: ["q_proj", "v_proj", "k_proj", "o_proj"]
+  max_new_tokens: 512
+
+training:
+  seed: 42
+  epochs: 20
+  batch_size: 1
+  grad_accum_steps: 16
+  lr: 2.0e-4
+  warmup_ratio: 0.03
+  weight_decay: 0.01
+  fp16: true
+  output_dir: outputs/dear_bimcv_r
+  save_every_n_epochs: 2
+  eval_every_n_epochs: 1
+  num_workers: 2
